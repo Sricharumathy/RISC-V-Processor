@@ -1,0 +1,403 @@
+$date
+	Fri Dec 25 05:53:48 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module testbench $end
+$var reg 1 ! clk $end
+$var reg 1 " rst $end
+$scope module inst1 $end
+$var wire 32 # SrcA [31:0] $end
+$var wire 1 ! clk $end
+$var wire 1 " rst $end
+$var wire 1 $ zero $end
+$var wire 32 % pc_target [31:0] $end
+$var wire 32 & pc_out [31:0] $end
+$var wire 32 ' pc_next [31:0] $end
+$var wire 32 ( pc_4 [31:0] $end
+$var wire 7 ) opcode [6:0] $end
+$var wire 7 * func7 [6:0] $end
+$var wire 3 + func3 [2:0] $end
+$var wire 32 , SrcB [31:0] $end
+$var wire 1 - ResultSrc $end
+$var wire 32 . Result [31:0] $end
+$var wire 1 / RegWrite $end
+$var wire 32 0 RD2 [31:0] $end
+$var wire 32 1 RD1 [31:0] $end
+$var wire 32 2 RD [31:0] $end
+$var wire 1 3 PCSrc $end
+$var wire 1 4 MemWrite $end
+$var wire 32 5 Instr [31:0] $end
+$var wire 2 6 ImmSrc [1:0] $end
+$var wire 32 7 ImmExt [31:0] $end
+$var wire 1 8 ALUSrc $end
+$var wire 32 9 ALUResult [31:0] $end
+$var wire 3 : ALUControl [2:0] $end
+$var wire 5 ; A3 [4:0] $end
+$var wire 5 < A2 [4:0] $end
+$var wire 5 = A1 [4:0] $end
+$scope module dut $end
+$var wire 1 ! clk $end
+$var wire 32 > pc_in [31:0] $end
+$var wire 1 " rst $end
+$var reg 32 ? pc_out [31:0] $end
+$upscope $end
+$scope module dut1 $end
+$var wire 32 @ pc_out [31:0] $end
+$var wire 32 A pc_next [31:0] $end
+$upscope $end
+$scope module dut2 $end
+$var wire 32 B A [31:0] $end
+$var reg 32 C Instr [31:0] $end
+$upscope $end
+$scope module dut3 $end
+$var wire 5 D A1 [4:0] $end
+$var wire 5 E A2 [4:0] $end
+$var wire 5 F A3 [4:0] $end
+$var wire 32 G WD3 [31:0] $end
+$var wire 1 ! clk $end
+$var wire 1 " rst $end
+$var wire 1 / WE3 $end
+$var wire 32 H RD2 [31:0] $end
+$var wire 32 I RD1 [31:0] $end
+$var integer 32 J k [31:0] $end
+$upscope $end
+$scope module dut4 $end
+$var wire 32 K SrcA [31:0] $end
+$var wire 32 L SrcB [31:0] $end
+$var wire 3 M alucontrol [2:0] $end
+$var reg 32 N aluresult [31:0] $end
+$upscope $end
+$scope module dut5 $end
+$var wire 3 O func3 [2:0] $end
+$var wire 7 P func7 [6:0] $end
+$var wire 7 Q opcode [6:0] $end
+$var wire 1 $ zero $end
+$var reg 3 R ALUControl [2:0] $end
+$var reg 1 8 ALUSrc $end
+$var reg 2 S ImmSrc [1:0] $end
+$var reg 1 4 MemWrite $end
+$var reg 1 3 PCSrc $end
+$var reg 1 / RegWrite $end
+$var reg 1 - ResultSrc $end
+$upscope $end
+$scope module dut6 $end
+$var wire 2 T ImmSrc [1:0] $end
+$var wire 32 U Instr [31:0] $end
+$var reg 32 V ImmExt [31:0] $end
+$upscope $end
+$scope module dut7 $end
+$var wire 32 W A [31:0] $end
+$var wire 32 X RD [31:0] $end
+$var wire 32 Y WD [31:0] $end
+$var wire 1 4 WE $end
+$var wire 1 ! clk $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 Y
+bx X
+b0 W
+b110 V
+b11000101000001000110011 U
+b0 T
+b0 S
+b0 R
+b110011 Q
+b0 P
+b0 O
+b0 N
+b0 M
+b0 L
+b0 K
+b100000 J
+b0 I
+b0 H
+b0 G
+b100 F
+b110 E
+b101 D
+b11000101000001000110011 C
+b0 B
+b100 A
+b0 @
+b0 ?
+b100 >
+b101 =
+b110 <
+b100 ;
+b0 :
+b0 9
+08
+b110 7
+b0 6
+b11000101000001000110011 5
+04
+03
+bx 2
+b0 1
+b0 0
+1/
+b0 .
+0-
+b0 ,
+b0 +
+b0 *
+b110011 )
+b100 (
+b100 '
+b0 &
+b110 %
+z$
+b0 #
+1"
+0!
+$end
+#5
+b100000 J
+1!
+#10
+b10000 .
+b10000 G
+b110 ,
+b110 L
+b10000 9
+b10000 N
+b10000 W
+b110 0
+b110 H
+b110 Y
+b1010 #
+b1010 K
+b1010 1
+b1010 I
+0!
+0"
+#15
+b100 .
+b100 G
+b100 9
+b100 N
+b100 W
+1/
+b1 :
+b1 M
+b1 R
+b10000000110 7
+b10000000110 V
+b100000 *
+b100000 P
+b111 ;
+b111 F
+b1000 '
+b1000 >
+b1000000011000101000001110110011 5
+b1000000011000101000001110110011 C
+b1000000011000101000001110110011 U
+b1000 (
+b1000 A
+b10000001010 %
+b100 &
+b100 ?
+b100 @
+b100 B
+1!
+#20
+0!
+#25
+b10 .
+b10 G
+b10 9
+b10 N
+b10 W
+1/
+b10 :
+b10 M
+b10 R
+b110 7
+b110 V
+b0 *
+b0 P
+b111 +
+b111 O
+b1000 ;
+b1000 F
+b1100 '
+b1100 >
+b11000101111010000110011 5
+b11000101111010000110011 C
+b11000101111010000110011 U
+b1100 (
+b1100 A
+b1110 %
+b1000 &
+b1000 ?
+b1000 @
+b1000 B
+1!
+#30
+0!
+#35
+b1110 .
+b1110 G
+b1110 9
+b1110 N
+b1110 W
+1/
+b11 :
+b11 M
+b11 R
+b110 +
+b110 O
+b1001 ;
+b1001 F
+b10000 '
+b10000 >
+b11000101110010010110011 5
+b11000101110010010110011 C
+b11000101110010010110011 U
+b10000 (
+b10000 A
+b10010 %
+b1100 &
+b1100 ?
+b1100 @
+b1100 B
+1!
+#40
+0!
+#45
+b1100 .
+b1100 G
+b1100 9
+b1100 N
+b1100 W
+1/
+b100 :
+b100 M
+b100 R
+b100 +
+b100 O
+b1010 ;
+b1010 F
+b10100 '
+b10100 >
+b11000101100010100110011 5
+b11000101100010100110011 C
+b11000101100010100110011 U
+b10100 (
+b10100 A
+b10110 %
+b10000 &
+b10000 ?
+b10000 @
+b10000 B
+1!
+#50
+0!
+#55
+b0 .
+b0 G
+b0 9
+b0 N
+b0 W
+1/
+b101 :
+b101 M
+b101 R
+b10 +
+b10 O
+b1011 ;
+b1011 F
+b11000 '
+b11000 >
+b11000101010010110110011 5
+b11000101010010110110011 C
+b11000101010010110110011 U
+b11000 (
+b11000 A
+b11010 %
+b10100 &
+b10100 ?
+b10100 @
+b10100 B
+1!
+#60
+0!
+#65
+1/
+b110 :
+b110 M
+b110 R
+b11 +
+b11 O
+b1100 ;
+b1100 F
+b11100 '
+b11100 >
+b11000101011011000110011 5
+b11000101011011000110011 C
+b11000101011011000110011 U
+b11100 (
+b11100 A
+b11110 %
+b11000 &
+b11000 ?
+b11000 @
+b11000 B
+1!
+#70
+0!
+#75
+bx ,
+bx L
+0/
+b111 :
+b111 M
+b111 R
+bx 0
+bx H
+bx Y
+bx #
+bx K
+bx 1
+bx I
+bx 7
+bx V
+bx *
+bx P
+bx +
+bx O
+bx )
+bx Q
+bx ;
+bx F
+bx <
+bx E
+bx =
+bx D
+b100000 '
+b100000 >
+bx 5
+bx C
+bx U
+b100000 (
+b100000 A
+bx %
+b11100 &
+b11100 ?
+b11100 @
+b11100 B
+1!
+#80
+0!
