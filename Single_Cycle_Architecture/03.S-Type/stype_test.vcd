@@ -1,0 +1,248 @@
+$date
+	Mon Dec 28 12:29:49 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module testbench $end
+$var reg 1 ! clk $end
+$var reg 1 " rst $end
+$scope module inst1 $end
+$var wire 32 # SrcA [31:0] $end
+$var wire 1 ! clk $end
+$var wire 1 " rst $end
+$var wire 1 $ zero $end
+$var wire 32 % pc_target [31:0] $end
+$var wire 32 & pc_out [31:0] $end
+$var wire 32 ' pc_next [31:0] $end
+$var wire 32 ( pc_4 [31:0] $end
+$var wire 7 ) opcode [6:0] $end
+$var wire 7 * func7 [6:0] $end
+$var wire 3 + func3 [2:0] $end
+$var wire 32 , SrcB [31:0] $end
+$var wire 1 - ResultSrc $end
+$var wire 32 . Result [31:0] $end
+$var wire 1 / RegWrite $end
+$var wire 32 0 RD2 [31:0] $end
+$var wire 32 1 RD1 [31:0] $end
+$var wire 32 2 RD [31:0] $end
+$var wire 1 3 PCSrc $end
+$var wire 1 4 MemWrite $end
+$var wire 32 5 Instr [31:0] $end
+$var wire 2 6 ImmSrc [1:0] $end
+$var wire 32 7 ImmExt [31:0] $end
+$var wire 1 8 ALUSrc $end
+$var wire 32 9 ALUResult [31:0] $end
+$var wire 3 : ALUControl [2:0] $end
+$var wire 5 ; A3 [4:0] $end
+$var wire 5 < A2 [4:0] $end
+$var wire 5 = A1 [4:0] $end
+$scope module dut $end
+$var wire 1 ! clk $end
+$var wire 32 > pc_in [31:0] $end
+$var wire 1 " rst $end
+$var reg 32 ? pc_out [31:0] $end
+$upscope $end
+$scope module dut1 $end
+$var wire 32 @ pc_out [31:0] $end
+$var wire 32 A pc_next [31:0] $end
+$upscope $end
+$scope module dut2 $end
+$var wire 32 B A [31:0] $end
+$var reg 32 C Instr [31:0] $end
+$upscope $end
+$scope module dut3 $end
+$var wire 5 D A1 [4:0] $end
+$var wire 5 E A2 [4:0] $end
+$var wire 5 F A3 [4:0] $end
+$var wire 32 G WD3 [31:0] $end
+$var wire 1 ! clk $end
+$var wire 1 " rst $end
+$var wire 1 / WE3 $end
+$var wire 32 H RD2 [31:0] $end
+$var wire 32 I RD1 [31:0] $end
+$var integer 32 J k [31:0] $end
+$upscope $end
+$scope module dut4 $end
+$var wire 32 K SrcA [31:0] $end
+$var wire 32 L SrcB [31:0] $end
+$var wire 3 M alucontrol [2:0] $end
+$var reg 32 N aluresult [31:0] $end
+$upscope $end
+$scope module dut5 $end
+$var wire 3 O func3 [2:0] $end
+$var wire 7 P func7 [6:0] $end
+$var wire 7 Q opcode [6:0] $end
+$var wire 1 $ zero $end
+$var reg 3 R ALUControl [2:0] $end
+$var reg 1 8 ALUSrc $end
+$var reg 2 S ImmSrc [1:0] $end
+$var reg 1 4 MemWrite $end
+$var reg 1 3 PCSrc $end
+$var reg 1 / RegWrite $end
+$var reg 1 - ResultSrc $end
+$upscope $end
+$scope module dut6 $end
+$var wire 2 T ImmSrc [1:0] $end
+$var wire 32 U Instr [31:0] $end
+$var reg 32 V ImmExt [31:0] $end
+$upscope $end
+$scope module dut7 $end
+$var wire 32 W A [31:0] $end
+$var wire 32 X RD [31:0] $end
+$var wire 32 Y WD [31:0] $end
+$var wire 1 4 WE $end
+$var wire 1 ! clk $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope module testbench $end
+$scope module inst1 $end
+$scope module dut7 $end
+$var reg 32 Z \D_mem[10] [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx Z
+b0 Y
+bx X
+b10000 W
+b10000 V
+b10100110010100000100011 U
+b10 T
+b10 S
+b0 R
+b100011 Q
+b0 P
+b10 O
+b10000 N
+b0 M
+b10000 L
+b0 K
+b100000 J
+b0 I
+b0 H
+b10000 G
+b10000 F
+b101 E
+b110 D
+b10100110010100000100011 C
+b0 B
+b100 A
+b0 @
+b0 ?
+b100 >
+b110 =
+b101 <
+b10000 ;
+b0 :
+b10000 9
+18
+b10000 7
+b10 6
+b10100110010100000100011 5
+14
+03
+bx 2
+b0 1
+b0 0
+0/
+b10000 .
+0-
+b10000 ,
+b10 +
+b0 *
+b100011 )
+b100 (
+b100 '
+b0 &
+b10000 %
+z$
+b0 #
+1"
+0!
+$end
+#5000
+b0 2
+b0 X
+b100000 J
+1!
+#10000
+0!
+0"
+#11000
+bx 2
+bx X
+b101000 .
+b101000 G
+b101000 9
+b101000 N
+b101000 W
+b11000 #
+b11000 K
+b11000 1
+b11000 I
+b1001011 0
+b1001011 H
+b1001011 Y
+#15000
+b0 .
+b0 G
+b0 9
+b0 N
+b0 W
+b0 ,
+b0 L
+b0 6
+b0 S
+b0 T
+08
+b111 :
+b111 M
+b111 R
+04
+b0 0
+b0 H
+b0 Y
+b0 #
+b0 K
+b0 1
+b0 I
+b0 7
+b0 V
+b0 +
+b0 O
+b10011 )
+b10011 Q
+b0 ;
+b0 F
+b0 <
+b0 E
+b0 =
+b0 D
+b1000 '
+b1000 >
+b10011 5
+b10011 C
+b10011 U
+b1000 (
+b1000 A
+b100 %
+b100 &
+b100 ?
+b100 @
+b100 B
+b1001011 Z
+bx 2
+bx X
+1!
+#16000
